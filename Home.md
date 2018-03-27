@@ -16,3 +16,5 @@ The documents introduce the instructions and features of ICPC Training Summary p
         - 2.3.1 Edit summary
         - 2.3.2 Write with markdown
         - 2.3.3 History record
+- 3\. History
+    - 18/3/27 First Release
