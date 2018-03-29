@@ -1,4 +1,4 @@
-Welcome to the ICPC-Training-Summary wiki!
+Welcome to the ICPC Training Summary wiki!
 ----
 The documents introduce the instructions and features of ICPC Training Summary project.
 - 1\. Quickstart
