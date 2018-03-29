@@ -2,9 +2,9 @@ Welcome to the ICPC-Training-Summary wiki!
 ----
 The documents introduce the instructions and features of ICPC Training Summary project.
 - 1\. Quickstart
-    - 1.1 [Installation & Configuration](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.1-Installation-&-Configuration)
-    - 1.2 [Deployment](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.2-Deployment)
-    - 1.3 [Common Issues](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.3-Common-Issues)
+    - [1.1 Installation & Configuration](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.1-Installation-&-Configuration)
+    - [1.2 Deployment](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.2-Deployment)
+    - [1.3 Common Issues](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.3-Common-Issues)
 - 2\. Features
     - 2.1 Accounts
         - 2.1.1 User profile
