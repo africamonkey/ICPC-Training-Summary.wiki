@@ -17,4 +17,4 @@ The documents introduce the instructions and features of ICPC Training Summary p
         - 2.3.2 Write with markdown
         - 2.3.3 History record
 - 3\. Project History
-    - 18/3/27 First Release
+    - 18/3/27 [First Release](https://github.com/africamonkey/ICPC-Training-Summary/releases/tag/v1.0-beta.1)
