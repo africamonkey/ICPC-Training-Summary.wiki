@@ -7,11 +7,9 @@ The documents introduce the instructions and features of ICPC Training Summary p
     - [1.3 Common Issues](https://github.com/africamonkey/ICPC-Training-Summary/wiki/1.3-Common-Issues)
 - 2\. Features
     - 2.1 Accounts
-        - [2.1.1 User profile](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.1.1-User-Profile)
-        - 2.1.2 Authorities
-    - 2.2 Contests
-        - 2.2.1 Create a contest
-        - 2.2.2 Contest properties
+        - [2.1.1 User Profile](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.1.1-User-Profile)
+        - [2.1.2 User Authorities](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.1.2-User-Authorities)
+    - [2.2 Contest](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.2-Contest)
     - 2.3 Summary
         - 2.3.1 Edit summary
         - 2.3.2 Write with markdown
