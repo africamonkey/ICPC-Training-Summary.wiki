@@ -11,6 +11,6 @@ The documents introduce the instructions and features of ICPC Training Summary p
         - [2.1.2 User Authorities](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.1.2-User-Authorities)
     - [2.2 Contest](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.2-Contest)
     - 2.3 Summary
-        - 2.3.1 Edit summary
-        - 2.3.2 Write with markdown
-        - 2.3.3 History record
+        - [2.3.1 Edit Summary](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.3.1-Edit-Summary)
+        - [2.3.2 Write with Markdown](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.3.2-Write-with-Markdown)
+        - [2.3.3 History Record](https://github.com/africamonkey/ICPC-Training-Summary/wiki/2.3.3-History-Record)
